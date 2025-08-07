@@ -1,0 +1,49 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Example</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+</body>
+</html>
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+
+
+
+// Function to create table
+function createTable() {
+    const table = document.createElement('table');
+    const tbody = document.createElement('tbody');
+
+    // Create 4 rows
+    for (let i = 0; i < 4; i++) {
+        const row = document.createElement('tr');
+
+        // Create 3 columns for each row
+        for (let j = 0; j < 3; j++) {
+            const cell = document.createElement('td');
+            row.appendChild(cell);
+        }
+
+        tbody.appendChild(row);
+    }
+
+    table.appendChild(tbody);
+    document.body.appendChild(table);
+}

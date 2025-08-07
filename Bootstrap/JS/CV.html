@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+    const sectionHeaders = document.querySelectorAll('h2');
+    
+    sectionHeaders.forEach(header => {
+        header.addEventListener('click', function() {
+            const content = header.nextElementSibling;
+            if (content.style.display === 'none') {
+                content.style.display = 'block';
+            } else {
+                content.style.display = 'none';
+            }
+        });
+    });
+});
+    </script>
+</head>
+<body>
+    <div class="resume-container">
+        <header>
+            <h1>Inje Suchitra</h1>
+            <p>Software Developer</p>
+        </header>
+        <section class="summary">
+            <h2>Summary</h2>
+            <p>Highly motivated software developer with experience in web development and a passion for learning new technologies.</p>
+        </section>
+        <section class="experience">
+            <h2>Experience</h2>
+            <div class="job">
+                <h3>Software Developer at ABC Company</h3>
+                <p>2020-Present</p>
+                <ul>
+                    <li>Developed web applications using HTML, CSS, and JavaScript.</li>
+                    <li>Worked with backend technologies like Node.js and Express.</li>
+                </ul>
+            </div>
+            <div class="job">
+                <h3>Intern at DEF Startups</h3>
+                <p>Summer 2019</p>
+                <ul>
+                    <li>Assisted in developing a mobile app using React Native.</li>
+                    <li>Gained experience with Agile development methodologies.</li>
+                </ul>
+            </div>
+        </section>
+        <section class="education">
+            <h2>Education</h2>
+            <div class="degree">
+                <h3>Bachelor of Science in Computer Science</h3>
+                <p>University of XYZ, 2018-2022</p>
+            </div>
+        </section>
+        <section class="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML/CSS/JavaScript</li>
+                <li>Node.js</li>
+                <li>React</li>
+                <li>Git</li>
+            </ul>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+

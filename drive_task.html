@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rayan Adlirdard - Front-end Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+    body {
+      background-color: #f9f9fb;
+      color: #333;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #fff;
+      position: sticky;
+      top: 0;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    header nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+    header nav a.active {
+      color: #ffa500;
+    }
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px 50px;
+      background-color: #fff;
+    }
+    .hero-text {
+      max-width: 500px;
+    }
+    .hero-text h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+    .hero-text span {
+      color: #ffa500;
+    }
+    .hero-text p {
+      margin-bottom: 20px;
+      color: #666;
+    }
+    .hero-text button {
+      background: #ffa500;
+      border: none;
+      padding: 10px 20px;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    section.projects, section.recommendations, section.contact {
+      padding: 60px 50px;
+    }
+    h2 {
+      font-size: 28px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .project-grid, .recommendation-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .card h4 {
+      margin-top: 10px;
+      font-size: 16px;
+    }
+    .tags span {
+      font-size: 12px;
+      background: #eee;
+      padding: 5px;
+      margin: 3px;
+      display: inline-block;
+      border-radius: 4px;
+    }
+    .form-section {
+      display: flex;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    form button {
+      background: #ffa500;
+      padding: 10px 20px;
+      border: none;
+      color: white;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    footer {
+      background: #fff;
+      padding: 40px 50px;
+      margin-top: 40px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: #777;
+    }
+    .footer-links ul {
+      list-style: none;
+    }
+    .footer-links ul li {
+      margin: 5px 0;
+    }
+    .socials a {
+      margin-right: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div><img src="logo.png" alt="logo" height="30"></div>
+    <nav>
+      <a href="#" class="active">Home</a>
+      <a href="#">Skills</a>
+      <a href="#">Education</a>
+      <a href="#">Projects</a>
+      <a href="#">Recommendations</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>I'm Rayan Adlirdard <br><span>Front-end</span> Developer</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi.</p>
+      <button>HIRE ME</button>
+    </div>
+    <div><img src="illustration.png" alt="illustration" width="300"></div>
+  </section>
+
+  <section class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <!-- Repeat for each project -->
+      <div class="card">
+        <img src="project1.jpg" alt="Project">
+        <h4>How to Make Flyer Design</h4>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span><span>MongoDB</span>
+        </div>
+      </div>
+      <!-- Add more project cards here -->
+    </div>
+  </section>
+
+  <section class="recommendations">
+    <h2>Recommendations</h2>
+    <div class="recommendation-grid">
+      <!-- Repeat for each recommendation -->
+      <div class="card">
+        <p><strong>Great Quality!</strong></p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p><strong>James Gouse</strong><br>Graphic Designer</p>
+      </div>
+      <!-- Add more recommendation cards here -->
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="form-section">
+      <form>
+        <h3>Leave ME Your Info</h3>
+        <input type="text" placeholder="Your Full Name (Required)" required>
+        <input type="email" placeholder="Your Email (Required)" required>
+        <input type="text" placeholder="Subject">
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">SEND MESSAGE</button>
+      </form>
+
+      <div>
+        <h3>Contact Information</h3>
+        <p><strong>Country:</strong> Bangladesh</p>
+        <p><strong>City:</strong> Dhaka</p>
+        <p><strong>Street:</strong> 35 Vhatara, Badda</p>
+        <p><strong>Email:</strong> youremail@gmail.com</p>
+        <p><strong>Skype:</strong> @yourusername</p>
+        <p><strong>Telegram:</strong> @yourusername</p>
+        <p><strong>Phone:</strong> +88 0211356 587 235</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li>Home</li>
+        <li>Skills</li>
+        <li>Education</li>
+        <li>Projects</li>
+        <li>Recommendations</li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Portfolio</h4>
+      <ul>
+        <li>Frontend Development</li>
+        <li>Backend Development</li>
+        <li>Website Design</li>
+        <li>Machine Learning</li>
+        <li>Problem Solving & DSA</li>
+      </ul>
+    </div>
+    <div class="socials">
+      <h4>Connect</h4>
+      <a href="#">LinkedIn</a>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+    </div>
+  </footer>
+</body>
+</html>

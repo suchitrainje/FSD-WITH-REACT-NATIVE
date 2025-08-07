@@ -1,0 +1,45 @@
+.parent{
+    width: 100%;
+    height: 100svh;
+    border: solid black;
+    background-color: rgb(236, 239, 243);
+    justify-content: space-around;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.child1{
+    background-color: lightblue;
+
+
+
+}
+.child2{
+    background-color: lightpink;
+
+}
+.child3{
+    background-color: lightyellow;
+}
+.child4{
+    background-color: lightgreen;
+}
+.child5{
+    background-color: lightsalmon;
+}
+.child6{
+    background-color: lightcyan;
+
+}
+.child7{
+    background-color: lightgrey;
+}
+
+.child1,.child2,.child3,.child4,.child5,.child6,.child7{
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+}

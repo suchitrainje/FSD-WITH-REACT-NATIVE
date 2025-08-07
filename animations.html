@@ -1,0 +1,128 @@
+<html>
+    <head>
+       \<style>
+        .demo{
+    width: 100px;
+    height:100px;
+    background-color: red;
+    animation-name: ani1;
+    animation-duration: 3s;
+    position: relative;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.demo2{
+    width: 100px;
+    height:100px;
+    background-color: rgb(0, 0, 0);
+    position: relative;
+    animation-name: ani2;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+}
+.demo3{
+    width: 100px;
+    height:100px;
+    background-color: rgb(0, 0, 0);
+    position: relative;
+    animation-name: ani3;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-out;
+    animation-direction: alternate;
+    /* animation-delay: 1s; */
+}
+.demo4{
+    width: 50px;
+    height:50px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 100%;
+    animation: ani4 3s linear infinite;
+}
+@keyframes ani1{
+    from{
+        
+         left:0%;
+          background-color: black;
+          border-radius: 0%;
+    }
+    to{
+          
+          left:100%;
+          background-color: aqua;
+          border-radius: 100%;
+
+    }
+}
+@keyframes ani2{
+    0%{
+        background-color: rgb(248, 149, 68);
+        border-radius: 0%;
+        left:0%;
+    }
+    25%{
+        background-color: rgb(245, 255, 54);
+        border-radius: 25%;
+        left: 25%;
+    }
+    50%{
+        background-color: rgb(46, 244, 109);
+        border-radius: 0%;
+        left: 50%;
+    }
+    100%{
+        background-color: rgb(252, 129, 244);
+        border-radius: 100%;
+        left: 100%;
+    }
+}
+@keyframes ani3{
+    0%{
+        background-color: rgb(255, 0, 0);
+        border-radius: 0%;
+        left:0%;
+    }
+    25%{
+        background-color: rgb(0, 26, 255);
+        border-radius: 25%;
+        left: 25%;
+    }
+    50%{
+        background-color: rgb(255, 0, 255);
+        border-radius: 50%;
+        left: 50%;
+    }
+    100%{
+        background-color: rgb(64, 255, 0);
+        border-radius: 0%;
+        left: 100%;
+    }
+}
+@keyframes ani4{
+    0%{
+       box-shadow: 0px 0px 10px 10px black;
+    }
+    25%{
+       box-shadow: 0px 0px 20px 20px black;
+    }
+    50%{
+        box-shadow: 0px 0px 30px 30px black;
+    }
+    100%{
+        box-shadow: 0px 0px 50px 50px black;
+    }
+}
+       </style>
+    </head>
+    <body>
+        <div class="demo"></div>
+        <br>
+        <div class="demo2"></div>
+        <br>
+        <div class="demo3"></div>
+        <br>
+        <!-- <div class="demo4"></div> -->
+    </body>
+</html>

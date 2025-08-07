@@ -1,0 +1,31 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.timer-container{
+    width: 200px;
+    height: 200px;
+    font-size: 20px;
+    background-color: lightsalmon;
+    border-radius: 50%;
+    
+   
+}
+.timer-container h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#timer{
+    font-size: 30px;
+    margin-bottom: 20px;
+    justify-content: center;
+    align-items: center;
+}
+input[type="number"]{
+    width: 25px;
+    height: 10px;
+    font-size: 30px;
+}
